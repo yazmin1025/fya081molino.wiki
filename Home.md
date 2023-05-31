@@ -5,4 +5,4 @@ Nombres:Yazmin Adriana de la cruz Goez Jefe de plataforma
 Grado:  8
 Grupo:  1
 Colegio:Institucion.E.FE Y ALEGRIA AURES 
-Edad: 14 años 
+Edad: 14 años
