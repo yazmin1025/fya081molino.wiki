@@ -1,14 +1,12 @@
 
 MOLINO
 
-* Nombres: Yazmin Adriana de la cruz Goez: Jefe de plataforma
-         
-* María Angelica Silva Villa: Documentadora
-
+* Nombre: Yazmin Adriana de la cruz Goez: Jefe de plataforma
+     
 * Grado:  8
 
 * Grupo:  1
 
-* Colegio: Institucion.E.FE Y ALEGRIA AURES 
+* Colegio: I.E.FE Y ALEGRIA AURES 
 
 * Edad: 14 años
